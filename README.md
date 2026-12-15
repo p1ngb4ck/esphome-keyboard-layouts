@@ -137,7 +137,7 @@ format.
 
 ## Branches
 
-One branch per change; `main` contains every branch. Base: ESPHome `dev` at `a5a75738ad`.
+One branch per change; `main` contains every branch. Base: ESPHome `dev` at `994a87176f`.
 
 - `pr/keyboard-layouts` (chips: all; needs: `pr/relay-link`
   ([esphome-relay-link](https://github.com/p1ngb4ck/esphome-relay-link)), `pr/hid`
