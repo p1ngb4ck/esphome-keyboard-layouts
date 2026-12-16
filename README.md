@@ -59,7 +59,7 @@ At least one source (`directory`, `relay`, `http_sources`) is required. File for
 
 ## Catalog
 - Component `keyboard_layouts`:
-  [folder](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/main/esphome/components/keyboard_layouts),
+  [folder](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/main/components/keyboard_layouts),
   [options](CONFIGURATION.md#keyboard_layouts), [examples](CONFIGURATION.md#examples).
 - Branches: [main](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/main),
   [pr/keyboard-layouts](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/pr/keyboard-layouts).
@@ -169,7 +169,7 @@ on: [ATTRIBUTIONS.md](https://github.com/p1ngb4ck/esphome/blob/dev/ATTRIBUTIONS.
 
 ## Branch structure
 
-Each `pr/` branch holds one part of this topic on top of upstream and says in its `BRANCH.md` what it is based on.
+Every branch holds only this topic's components in `components/` (for `external_components`); the ESPHome core and every other component come from the installed ESPHome or from the topic repos named above. Each `pr/` branch holds one part of this topic and says in its `BRANCH.md` what it is based on.
 `main` holds all of them.
 
 - `pr/keyboard-layouts` is based on `pr/hid` of p1ngb4ck/esphome-hid, `pr/relay-link` of
