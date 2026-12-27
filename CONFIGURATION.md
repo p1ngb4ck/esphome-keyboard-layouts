@@ -12,6 +12,8 @@ The first steps are in [README.md](README.md).
 | `http_sources` | `[]` | Up to 4 base URLs of web servers that answer `<url>/keyboard` (the list) and `<url>/keyboard?layout=<name>`. Needs `relay_link`. |
 | `device_select` | - | A select of the connected keyboards (`name`, ... as any select); the layout sensor and changes apply to the selected one. |
 | `layout_sensor` | - | A text sensor with the selected keyboard's layout. |
+| `summary_sensor` | - | A text sensor with all connected keyboards and their layouts. |
+| `on_change` | - | The keyboards, their layouts or the list of layouts changed. |
 
 At least one source (`directory`, `relay`, `http_sources`) is required. The list offered is the union of all
 sources; a layout is loaded from the storage first, then the relay, then the HTTP sources. Each keyboard's choice is

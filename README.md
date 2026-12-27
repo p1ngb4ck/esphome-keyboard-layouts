@@ -63,15 +63,21 @@ At least one source (`directory`, `relay`, `http_sources`) is required. File for
   [options](CONFIGURATION.md#keyboard_layouts), [examples](CONFIGURATION.md#examples).
 - Branches: [main](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/main),
   [pr/keyboard-layouts](https://github.com/p1ngb4ck/esphome-keyboard-layouts/tree/pr/keyboard-layouts).
-- Needed repos: [esphome-hid](https://github.com/p1ngb4ck/esphome-hid) (`hid`),
+- Needs, always: [esphome-hid](https://github.com/p1ngb4ck/esphome-hid) (`hid`),
   [esphome-storage-interface](https://github.com/p1ngb4ck/esphome-storage-interface) (`storage`),
-  [esphome-relay-link](https://github.com/p1ngb4ck/esphome-relay-link) (`fixed_containers`, `relay_link`),
-  [esphome-usb-drivers](https://github.com/p1ngb4ck/esphome-usb-drivers) (`usb_hid`),
-  [esphome-usb-host](https://github.com/p1ngb4ck/esphome-usb-host) (`usb_host`),
-  [esphome-esp32-platform](https://github.com/p1ngb4ck/esphome-esp32-platform) (`esp32`); for an SD card
-  [esphome-storage-drivers](https://github.com/p1ngb4ck/esphome-storage-drivers) (`sd_storage`); Bluetooth keyboards
-  [esphome-bluetooth](https://github.com/p1ngb4ck/esphome-bluetooth).
-- All topics together: `github://p1ngb4ck/esphome@dev`.
+  [esphome-relay-link](https://github.com/p1ngb4ck/esphome-relay-link) (`fixed_containers`).
+- Needs, only with:
+  - `relay` / `http_sources`: [esphome-relay-link](https://github.com/p1ngb4ck/esphome-relay-link) (`relay_link`).
+  - USB keyboards: [esphome-usb-drivers](https://github.com/p1ngb4ck/esphome-usb-drivers) (`usb_hid`),
+    [esphome-usb-host](https://github.com/p1ngb4ck/esphome-usb-host) (`usb_host`),
+    [esphome-esp32-platform](https://github.com/p1ngb4ck/esphome-esp32-platform) (`esp32`).
+  - Bluetooth keyboards: [esphome-bluetooth](https://github.com/p1ngb4ck/esphome-bluetooth).
+  - layouts on an SD card: [esphome-storage-drivers](https://github.com/p1ngb4ck/esphome-storage-drivers)
+    (`sd_storage`).
+- The package system's part of this component is in
+  [esphome-package-manager](https://github.com/p1ngb4ck/esphome-package-manager) (`patches/`).
+- All topics together: install [p1ngb4ck/esphome](https://github.com/p1ngb4ck/esphome) `dev` as the ESPHome:
+  `pip install https://github.com/p1ngb4ck/esphome/archive/dev.zip`.
 
 ---
 
@@ -137,7 +143,7 @@ format.
 
 ## Branches
 
-One branch per change; `main` contains every branch. Base: ESPHome `dev` at `994a87176f`.
+One branch per change; `main` contains every branch. Base: ESPHome `dev` at `d09d54a773`.
 
 - `pr/keyboard-layouts` (chips: all; needs: `pr/relay-link`
   ([esphome-relay-link](https://github.com/p1ngb4ck/esphome-relay-link)), `pr/hid`
@@ -149,8 +155,7 @@ One branch per change; `main` contains every branch. Base: ESPHome `dev` at `994
 The chips are those of `keyboard_layouts` itself; the keyboard's transport adds its own (USB host: ESP32-S2,
 ESP32-S3, ESP32-P4, ESP32-S31).
 
-All topics together: `github://p1ngb4ck/esphome@dev`. `external_components` replaces components only; the ESPHome
-core of the build host stays as installed.
+`external_components` replaces components only; the ESPHome core of the build host stays as installed.
 
 ## License
 
